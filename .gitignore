@@ -1,0 +1,44 @@
+# Datasets and large artifacts (do not commit > 50 MB or raw data)
+**/data/*.csv
+**/data/*.xls
+**/data/*.xlsx
+**/data/*.zip
+**/data/*.parquet
+**/data/*.json
+**/data/*.txt
+!**/data/README.md
+data/
+
+# Model checkpoints & large binaries
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.ckpt
+*.safetensors
+*.bin
+*.pkl
+*.joblib
+*.model
+*.vocab
+*.spm
+
+# Virtual environments & caches
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.cache/
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
