@@ -1,13 +1,6 @@
 # Datasets and large artifacts (do not commit > 50 MB or raw data)
-**/data/*.csv
-**/data/*.xls
-**/data/*.xlsx
-**/data/*.zip
-**/data/*.parquet
-**/data/*.json
-**/data/*.txt
+**/data/*
 !**/data/README.md
-data/
 
 # Model checkpoints & large binaries
 *.pt
